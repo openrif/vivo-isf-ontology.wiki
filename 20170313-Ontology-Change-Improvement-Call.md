@@ -4,6 +4,9 @@
 
 **Mike**: Last time we talked about what it might take to change the VIVO ontology, how to do it, etc.  As a Task Force we want this to be a time-limited activity.  What would we do to say we did something?  Based on conversations, assembled the following goals:
 
+**Duraspace Wiki Notes**:
+https://wiki.duraspace.org/display/VIVO/2017-03-13+Ontology+Improvement+Meeting+notes
+
 **Goals**:
 * Create a domain definition for the VIVO ontology
 * Make an ontology change - that is expected to be no / low impact; e.g. spelling correction, additional class; doesn't involve a change in the VIVO software
