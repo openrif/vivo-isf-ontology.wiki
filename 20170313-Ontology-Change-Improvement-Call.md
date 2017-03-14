@@ -1,6 +1,6 @@
 **Date**: Monday, March 13, 2017
 
-**Attendees**: Marijane White, Mike Conlon, Graham Triggs, Brian Lowe, Juliane Schneider, Violeta Ilik, Damaris Murry, Tenille Johnson, Dong Joon (DJ) Lee, 
+**Attendees**: Marijane White, Mike Conlon, Graham Triggs, Brian Lowe, Juliane Schneider, Violeta Ilik, Damaris Murry, Tenille Johnson, Dong Joon (DJ) Lee, Muhammad Javed
 
 **Mike**: Last time we talked about what it might take to change the VIVO ontology, how to do it, etc.  As a Task Force we want this to be a time-limited activity.  What would we do to say we did something?  Based on conversations, assembled the following goals:
 
