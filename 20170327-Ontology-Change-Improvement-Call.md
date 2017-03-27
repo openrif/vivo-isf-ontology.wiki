@@ -2,11 +2,14 @@
 
 **Attendees**: Mike Conlon, Brian Lowe, Graham Triggs, Juliane Schneider, Christian Hauschke, Damaris Murry, Muhammed Javed, DJ Lee, Marijane White, Violeta Ilik
 
-
 **Goals**
 Create a domain definition for the VIVO ontology
 Make an ontology change - that is expected to be no / low impact; e.g. spelling correction, additional class; doesn't involve a change in the VIVO software
 Make an ontology change where there is a software change (preferably a small change)
+
+Notes at the VIVO wiki:
+https://wiki.duraspace.org/display/VIVO/2017-03-27+Ontology+Improvement+Meeting+notes
+
 
 **Mike**: Changes that create no impact, changes that have a destroying impact, etc.  Let's find some examples of each kind of change and discuss them.
 
