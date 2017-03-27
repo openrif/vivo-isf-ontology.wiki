@@ -1,6 +1,6 @@
 **Date**: Monday, March 27
 
-**Attendees**: Mike Conlon, Brian Lowe, Graham Triggs, Juliane Schneider, Christian Hauschke, Damaris Murry, Muhammed Javed, DJ Lee, Marijane White, Violeta Ilik
+**Attendees**: Mike Conlon, Brian Lowe, Graham Triggs, Juliane Schneider, Christian Hauschke, Damaris Murry, Muhammed Javed, DJ Lee, Marijane White, Violeta Ilik, Tenille Johnson,
 
 **Goals**
 Create a domain definition for the VIVO ontology
