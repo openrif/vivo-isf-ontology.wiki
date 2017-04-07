@@ -33,9 +33,9 @@ Along those lines, it is important for VIVO to identify the things it's talking 
 
 **Mike**: But if it's language, that's a bit orthogonal to what we're talking about.  The concepts in the ontology should be universal, and represented in multiple languages.  Could see some things that are only relevant in a local context.
 
-**Christian**: Example of a concept, Facultet (sp?) could not find in UK/US, but we also don't have things like Colleges in Germany
+**Christian**: Example of a concept, Fakultät (sp?) could not find in UK/US, but we also don't have things like Colleges in Germany
 
-**Violeta**: Facultet might be kind of like a college.
+**Violeta**: Fakultät might be kind of like a college.
 
 **Christian**: Perhaps, we've had years of discussion on the subject.
 
