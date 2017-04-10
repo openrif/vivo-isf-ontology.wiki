@@ -91,7 +91,7 @@ Explains why VIVO-ISF still refers to VIVO:  Originally, the top level -- encomp
 
 **Action items**:
 * triage the issues in the community repo, with the goal of eliminating it.
-* obtain a copy of the eagle-i OWL file
+* obtain a copy of the eagle-i OWL file (see browseable ui at https://search.eagle-i.net/model/)
 * Compare contents of eagle-i with the public vivo OWL file
 * Comparing contents of ontology in the VIVO source code with the public vivo OWL file
 * improve documentation on the ISF
