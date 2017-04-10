@@ -49,7 +49,7 @@ ROBOT has a good example set, fork the repo and run on your machine locally.
 
 **Javed**:
 * so if we extract vivo-core from VIVO-ISF, who decides?
-*  how do you differentiate between the ISF and the VIVO domain ontology?
+*  how do you differentiate between the ISF and the VIVO domain ontology? Will entities in VIVO domain ontology ALWAYS comes from ISF? Can new entities be defined in VIVO domain ontology that are NOT extracted from ISF? If No, We are good. If Yes, it is possible, then there should be differentiation between them. 
 
 **Marijane**:
 * the community decides - VIVO sites and developers, eagle-i, openRIF.  mostly a question of process and communication.
