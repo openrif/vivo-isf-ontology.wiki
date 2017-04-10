@@ -4,7 +4,7 @@
 
 **Goals**: Last time we talked about impact of changes, issues Javed identified, asking sites to run SPARQL queries
 
-Note: Marijane is going to do a terrible job of taking notes today.
+**Note**: Marijane is going to do a terrible job of taking notes today.
 
 Starting off with Javed's list of known issues. https://www.dropbox.com/s/976depqlqrnah65/ontologyErrors.docx?dl=0
 
@@ -39,7 +39,7 @@ It's unclear.  ISF is the CTSA data standard, and the eagle-i ontology is extrac
 yes, no current process, was done once manually in 2013.
 why not start with what eagle-i is doing?
 
-Marijane:
+**Marijane**:
 Agreed, we could start with what eagle-i is doing.  Two approaches
 * Shahim's tools, which are used in eagle-i https://github.com/ShahimEssaid/OwlCL
 * OBO ROBOT tool, does similar things https://github.com/ontodev/robot
@@ -51,18 +51,17 @@ ROBOT has a good example set, fork the repo and run on your machine locally.
 * so if we extract vivo-core from VIVO-ISF, who decides?
 *  how do you differentiate between the ISF and the VIVO domain ontology?
 
-Marijane:
-* the community decides - VIVO sites and developers, eagle-i, openRIF 
+**Marijane**:
+* the community decides - VIVO sites and developers, eagle-i, openRIF.  mostly a question of process and communication.
 * differentiating is a good question.  would like to change names.
 
-Christian:
-*  thank you for explanation of relationship of the projects
+**Christian**:
+* thank you for explanation of relationship of the projects
 * can this be documented?  
 
 
-Marijane gave a tour of the repositories.  Which one should we use?  we have "community" and "vivo-isf-ontology", which is confusing.
+**Marijane** gave a tour of the existing github repositories.  Which one should we use?  we have "community" and "vivo-isf-ontology", which is confusing.
 decision: triage the issues in https://github.com/openrif/community.  move to https://github.com/openrif/vivo-isf-ontology issues as appropriate.  Goal: remove the community repository, put issues in the vivo-isf-ontology repo.
-
 
 **Javed**:
 still have a question about namespaces.  "core" URI
