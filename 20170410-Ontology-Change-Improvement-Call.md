@@ -64,7 +64,7 @@ ROBOT has a good example set, fork the repo and run on your machine locally.
 decision: triage the issues in https://github.com/openrif/community.  move to https://github.com/openrif/vivo-isf-ontology issues as appropriate.  Goal: remove the community repository, put issues in the vivo-isf-ontology repo.
 
 **Javed**:
-still have a question about namespaces.  "core" URI
+still have a question about namespaces.  Term "core" in the URI. The ISF ontology uses "core" in its namespace. That means, we cannot differentiate using terms "ISF" and "Core". They represent the same?
 
 
 **Brian**:
