@@ -65,7 +65,7 @@ still have a question about namespaces.  "core" URI
 
 
 Brian:
-- "core" ontology vs domain ontology
+- "core" ontology vs domain ontology: it used to be that "core" referred to the entities defined in the http://vivoweb.org/ontology/core# namespace.  The subset of VIVO-ISF that the VIVO software shipped by default was referred to as the "VIVO" ontology, while the actual file served from the http://vivoweb.org/ontology/core URL was the "public" ontology.  
 
 Javed:
 agrees with marijane about name changes
@@ -75,7 +75,7 @@ Marijane:
 ISF is confusing
 
 Brian:
-Explains why VIVO-ISF still refers to VIVO
+Explains why VIVO-ISF still refers to VIVO:  Originally, the top level -- encompassing both VIVO and eagle-i -- was just supposed to be the "ISF."  But then there was pushback because this name seemed to generic and confusing, and there was concern about not making the CTSAs, who had voted the "VIVO Ontology" as a "standard," feel like things had been fundamentally changed.  So there was pressure to include the VIVO brand name at the top level.
 
 
 Javed: Question for Graham - where are files saved in the VIVO source code?
