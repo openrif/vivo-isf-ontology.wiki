@@ -75,7 +75,7 @@ Marijane:
 ISF is confusing
 
 Brian:
-Explains why VIVO-ISF still refers to VIVO:  Originally, the top level -- encompassing both VIVO and eagle-i -- was just supposed to be the "ISF."  But then there was pushback because this name seemed to generic and confusing, and there was concern about not making the CTSAs, who had voted the "VIVO Ontology" as a "standard," feel like things had been fundamentally changed.  So there was pressure to include the VIVO brand name at the top level.
+Explains why VIVO-ISF still refers to VIVO:  Originally, the top level -- encompassing both VIVO and eagle-i -- was just supposed to be the "ISF."  But then there was pushback because this name seemed too generic and confusing, and there was concern about not making the CTSAs, who had voted the "VIVO Ontology" as a "standard," feel like things had been fundamentally changed.  So there was pressure to include the VIVO brand name at the top level.
 
 
 Javed: Question for Graham - where are files saved in the VIVO source code?
