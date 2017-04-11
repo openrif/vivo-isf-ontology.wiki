@@ -1,6 +1,6 @@
 **Date**: April 10, 2017
 
-**Attendees**: Brian Lowe, Marijane White, Tatiana Walther, Muhammed Javed, Graham Triggs, Juliane Schneider, Damaris Murry, Christian Hauschke, Dong Joon (DJ) Lee, 
+**Attendees**: Brian Lowe, Marijane White, Tatiana Walther, Muhammad Javed, Graham Triggs, Juliane Schneider, Damaris Murry, Christian Hauschke, Dong Joon (DJ) Lee, 
 
 **Goals**: Last time we talked about impact of changes, issues Javed identified, asking sites to run SPARQL queries
 
