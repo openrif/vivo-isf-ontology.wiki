@@ -10,7 +10,7 @@
 
 **Mike**: Apologies for missing several meetings, several issues kept me away from things.
 
-One of the things he did was attending the Protege Short Course at Stanford, heard from them about ontology design, construction, etc.  Very intense -- 150 exercises in three days, all while being lectured by very smart postdocs.  Had interesting conversations over lunch about ontology change management.  They don't have a lot of stuff wrapped into software and a community like we do.  Mostly vocabularies.  
+One of the things I did was attending the Protege Short Course at Stanford, heard from them about ontology design, construction, etc.  Very intense -- 150 exercises in three days, all while being lectured by very smart postdocs.  Had interesting conversations over lunch about ontology change management.  They don't have a lot of stuff wrapped into software and a community like we do.  Mostly vocabularies.  
 
 Also trying to push concepts of property chains and inference in VIVO.  Initially conservative but more could be done here.
 
