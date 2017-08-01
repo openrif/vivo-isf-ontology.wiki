@@ -1,6 +1,6 @@
 **Date**: July 31, 2017
 
-**Attendees**: Anna Kazprzik, Tatiana Walther, Marijane White, Mike Conlon, DJ Lee
+**Attendees**: Anna Kasprzik, Tatiana Walther, Marijane White, Mike Conlon, DJ Lee
 
 **Agenda**:
 1. Plans for meeting at the conference
