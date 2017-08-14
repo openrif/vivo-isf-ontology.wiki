@@ -1,4 +1,4 @@
-* [openrif/community issues](https://github.com/openrif/community/issues) is used for questions and ideas regarding OpenRif and ontologies developed and maintained by OpenRif.
+* [openrif/community issues](https://github.com/openrif/community/issues) is used for questions and ideas regarding OpenRif and the future of ontologies developed and maintained by OpenRif.
 
 * [openrif/vivo-isf-ontology issues](https://github.com/openrif/vivo-isf-ontology/issues) is used to track issues related to making changes to the VIVO-ISF Ontology.
 
