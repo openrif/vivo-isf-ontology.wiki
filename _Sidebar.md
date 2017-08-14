@@ -1,0 +1,8 @@
+The VIVO-ISF ontology is an information standard for representing scholarly work.
+
+* [Home](https://github.com/openrif/vivo-isf-ontology/wiki)
+* [Task Force](https://github.com/openrif/vivo-isf-ontology/wiki/Ontology-Improvement-Task-Force)
+
+Additional Resources
+
+* [VIVO project task force wiki](https://wiki.duraspace.org/display/VIVO/Ontology+Improvement+Task+Force)
