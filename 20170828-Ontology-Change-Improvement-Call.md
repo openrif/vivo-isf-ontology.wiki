@@ -1,4 +1,4 @@
-**Date**:
+**Date**: 28 August 2017
 
 **Attendees**: Anna Kazprzik, Christian Hauschke, Graham Triggs, Muhammad Javed, Marijane White, Mike Conlon, Violeta Ilik
 
