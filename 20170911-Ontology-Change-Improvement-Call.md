@@ -8,7 +8,9 @@
 
 **Marijane**: Mike is probably not joining us today because of Hurricane Irma.
 
-**Javed**: I looked at the filegraph a little bit, in two ways.  What's declared, and what's not declared.
+**Javed**: I looked at the filegraph a little bit, in two ways.  
+1) What's declared, and what's not declared.
+2) What is declared but defined differently.
 
 see notes at : (starting on page two for Javed's notes)
 https://goo.gl/pxAVH1
