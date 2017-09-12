@@ -10,7 +10,7 @@
 
 **Javed**: I looked at the filegraph a little bit, in two ways.  
 1) What's declared, and what's not declared.
-2) What is declared but defined differently.
+2) What is declared but defined differently in two files.
 
 see notes at : (starting on page two for Javed's notes)
 https://goo.gl/pxAVH1
