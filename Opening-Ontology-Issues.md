@@ -10,4 +10,6 @@ Once opened, issues are assigned to analysts to assess the impact of the propose
 * *impact medium* the change impacts areas of VIVO that are in use, but may not be common, affecting dozens of sites, of dozens of changes in the code, that would require extensive testing to insure the functionality is at or above the functionality provided before the change was made.  Extensive documentation, and potential assistance to sites may be needed to help them make the change.
 * *impact high* the change is fundamental to the way VIVO operates.  Hundreds of changes to code, changes to all existing VIVO triple stores, changes to many/most queries of VIVO data.  Required, extensive training, utilities and testing programs will be needed to insure all sites are able to make the required changes.
 
+Issues without impact labels have not been reviewed by analysts.
+
 **Note** Projects using the VIVO-ISF ontology likely have their own issue tracking systems and practices.  Some projects may wish to link issues between systems to insure appropriate software development in support of ontological change.  See [VIVO Jira](https://jira.duraspace.org/projects/VIVO/issues) for issues related to the VIVO project.
