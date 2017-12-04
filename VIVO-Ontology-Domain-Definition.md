@@ -9,7 +9,7 @@ The VIVO ontology is used to represent the expertise of people engaged in the cr
 1. What is the scholarly output of institution y over time period t?
 1. Which people have created or have proficiency in the use of resource z?
 1. What patents, papers, awards, grants, datasets, art work, performances, credentials, or other evidence of expertise does a person have?
-1. What is the scope of the expertise of an person? How is it limited in time, geography, or domain?
+1. What is the scope of the expertise of a person? How is it limited in time, geography, or domain?
 1. What is the provenance of the evidence regarding expertise?
 
 # Consequences and observations
