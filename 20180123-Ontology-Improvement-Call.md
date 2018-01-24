@@ -1,6 +1,6 @@
 **Date**: 2018.01.23
 
-**Attendees**: Mike Conlon, Andrew Woods, Marijane White
+**Attendees**: Mike Conlon, Andrew Woods, Marijane White, Javed Muhammed
 
 **Agenda**: (From Mike's email to openrif-dev) We have some catching up to do, and perhaps Javed can fill us in on his efforts with respect to creating a single file for us to work from.  I can share updates on VIVO development.  
 
