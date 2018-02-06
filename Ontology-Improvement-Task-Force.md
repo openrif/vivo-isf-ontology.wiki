@@ -17,3 +17,4 @@ A VIVO project task force is considering how best to implement processes for ont
 * https://github.com/openrif/vivo-isf-ontology/wiki/20170814-Ontology-Change-Improvement-Call
 * https://github.com/openrif/vivo-isf-ontology/wiki/20171009-Ontology-Change-Improvement-Call
 * https://github.com/openrif/vivo-isf-ontology/wiki/20180123-Ontology-Change-Improvement-Call
+* https://github.com/openrif/vivo-isf-ontology/wiki/20180206-Ontology-Change-Improvement-Call
