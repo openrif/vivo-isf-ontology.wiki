@@ -2,7 +2,7 @@
 
 **Attendees**: Brian Lowe, Muhammad Javed, Marijane White, Damaris Murry, Christian Hauschke
 
-**Agenda*: 
+**Agenda**: 
 
 * Review vivo.owl
 * Review applicationConfiguration.owl
