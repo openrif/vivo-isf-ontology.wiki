@@ -51,8 +51,6 @@ table includes node count (subj, pred, or object)
 
 **Javed** If something does not exist in the VIVO ontologies, good: add classes and properties from outside.  But if it exists and is modeled in a different way... 
 
-**Mike**
-
 **Brian** will double-check Mike's conclusion that application is unaffected by reorganization.
 
 **Mike** We know that the ontology list is generated manually, and we know it's not a complete list.  We use RDF RDFS, XSD, etc.  Question is what is the list, if not a complete list. Two more examples: issue of application ontologies: Vitro public constructs, but don't have other Vitro ontology. there might be four things under the heading of Vitro singletons: have the Event Ontology.  We are using exactly one class from the Event Ontology.  There are probably half a dozen other ontologies that are in a similar situation but are not on this list. SWO, etc? What kind of a list would be like?
