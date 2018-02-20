@@ -41,57 +41,33 @@ table includes node count (subj, pred, or object)
 
 **Ralph** For us, humanities is a big one
 
-Christian
+**Christian** For translations, for example, need to keep track of changes so we can translate everything.  Don't have time to make diffs of everything; should be tracked automatically if possible.
 
-For translations, for example, need to keep track of changes so we can translate eveything.  Don't have time to make diffs of everything; should be tracked automatically if possible.
-Javed
+**Javed** two different ways of using additional ontologies.  Maybe you want to import a specific thing, but maybe you import an ontology that has some overlap with what's already in VIVO.  Should we look into issues of mapping to other ontologies?
 
-two different ways of using additional ontologies.  Maybe you want to import a specific thing, but maybe you import an ontology that has some overlap with what'ß already in VIVO.  Should we look into issues of mapping to other ontologies?
-Violeta
+**Violeta** think we should look into the mapping
 
-think we should look into the mapping
-Mike
+**Mike** we have a way of expressing things.  May be incomplete, and should be made more complete.  Other people have other ways of expressing the same things.  That's a mapping problem.  If the thing is actually the same thing, you can have a sameAs.  But I would get concerned if the VIVO community starts referring to the same things with different ontological terms. [General agreement]
 
-we have a way of expressing things.  May be incomplete, and should be made more complete.  Other people have other ways of expressing the same things.  That's a mapping problem.  If the thing is actually the same thing, you can have a sameAs.  But I would get concerned if the VIVO community starts referring to the same things with different ontological terms. [General agreement]
-Javed
+**Javed** If something does not exist in the VIVO ontologies, good: add classes and properties from outside.  But if it exists and is modeled in a different way... 
 
-If something does not exist in the VIVO ontologies, good: add classes and properties from outside.  But if it exists and is modeled in a different way... 
-Mike
+**Mike**
 
-Not what we want to support in VIVO work.
-Brian: will double-check Mike's conclusion that application is unaffected by reorganization.
+**Brian** will double-check Mike's conclusion that application is unaffected by reorganization.
 
-Mike
+**Mike** We know that the ontology list is generated manually, and we know it's not a complete list.  We use RDF RDFS, XSD, etc.  Question is what is the list, if not a complete list. Two more examples: issue of application ontologies: Vitro public constructs, but don't have other Vitro ontology. there might be four things under the heading of Vitro singletons: have the Event Ontology.  We are using exactly one class from the Event Ontology.  There are probably half a dozen other ontologies that are in a similar situation but are not on this list. SWO, etc? What kind of a list would be like?
 
-We know that the ontology list is generated manually, and we know it's not a complete list.  We use RDF RDFS, XSD, etc.  
-Question is what is the list, if not a complete list.
-Two more examples:
-issue of application ontologies: Vitro public constructs, but don't have other Vitro ontology.
-there might be four things under the heading of Vitro
-singletons: have the Event Ontology.  We are using exactly one class from the Event Ontology.  There are probably half a dozen other ontologies that are in a similar situation but are not on this list.
-SWO, etc?
-What kind of a list would be like?
-Javed
+**Javed** at least list of domain ontologies 
 
-at least list of domain ontologies
-OBO, SWO, etc.  Not RDFS, RDF, etc.
-Julianne: will make a Google doc of what eagle-i pulls from VIVO
-Mike
+**Julianne: will make a Google doc of what eagle-i pulls from VIVO**
 
-Maybe won't include foundational things
-List 8 years in the making; closing in on it
-Vitro public (for image-to-individual assertions) versus Vitro ontology (other application-specific entities)
-How do we feel about more/less of application-type things in the ontology list?
-clearly should be documented somewhere in the technical documentation, but probably don't need to be in the domain ontology list
-Violeta
+**Mike** Maybe won't include foundational things.  List 8 years in the making; closing in on it.  Vitro public (for image-to-individual assertions) versus Vitro ontology (other application-specific entities) How do we feel about more/less of application-type things in the ontology list? clearly should be documented somewhere in the technical documentation, but probably don't need to be in the domain ontology list
 
-Moved Google docs to Ontology Improvement Task Force folder
+**Violeta** Moved Google docs to Ontology Improvement Task Force folder
 Think we should make an effort to reach out to communities, e.g. schema.org people.  Just have them talk to us and interact with them more.  
 People like Jim Hendler, Tim Berners-Lee.   Use their wisdom from time to time.
-Mike
 
-Tim Berners-Lee is working with MIT on https://solid.mit.edu/.  Have spent a lot of time thinking about permissions and authorities; central thing for social interaction to work on the Web.
+**Mike** Tim Berners-Lee is working with MIT on https://solid.mit.edu/.  Have spent a lot of time thinking about permissions and authorities; central thing for social interaction to work on the Web.
 Like the idea of trying to find related ontological work and reaching out to them.  Keep that conversation going in Slack.  What projects and ideas we think are important.  We do need to be more involved with others.
-Christian
 
-Sören Auer is getting people together for Open Research Knowledge Graph (ORKG; working paper on Zenodo: https://doi.org/10.5281/zenodo.1157185); move from publication to fact-based publication.  Will send white paper around; in Germany in three weeks will be a workshop on this topic.
+**Christian** Sören Auer is getting people together for Open Research Knowledge Graph (ORKG; working paper on Zenodo: https://doi.org/10.5281/zenodo.1157185); move from publication to fact-based publication.  Will send white paper around; in Germany in three weeks will be a workshop on this topic.
