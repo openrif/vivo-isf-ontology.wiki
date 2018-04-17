@@ -5,9 +5,8 @@
 **Agenda**: https://wiki.duraspace.org/display/VIVO/2018-04-17+Ontology+Improvement+Call
 
 
-Our German sprint participants may have trouble joining the Sprint 1 meetings for timing reasons.
-
 ## Sprint 1
+Our German sprint participants may have trouble joining the Sprint 1 meetings for timing reasons, they are happening at 7-8pm their time.
 
 VIVO ontology & Ontologies.owl file update
 * task is to verify the files
