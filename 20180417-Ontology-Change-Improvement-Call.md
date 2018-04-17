@@ -1,13 +1,13 @@
-Date: 2018.04.17
+**Date**: 2018.04.17
 
-Attendees: Marijane White, Christian Hauschke, Tatiana Walther, Muhammad Javed, Brian Lowe, Ralph O'Flinn, Juliane Schneider, Damaris Murry
+**Attendees**: Marijane White, Christian Hauschke, Tatiana Walther, Muhammad Javed, Brian Lowe, Ralph O'Flinn, Juliane Schneider, Damaris Murry
 
-Agenda: https://wiki.duraspace.org/display/VIVO/2018-04-17+Ontology+Improvement+Call
+**Agenda**: https://wiki.duraspace.org/display/VIVO/2018-04-17+Ontology+Improvement+Call
 
 
 Our German sprint participants may have trouble joining the Sprint 1 meetings for timing reasons.
 
-**Sprint 1:**
+## Sprint 1
 
 VIVO ontology & Ontologies.owl file update
 * task is to verify the files
@@ -22,36 +22,36 @@ VCARD ontology update (HomeWork):
 Javed will be working on the preparation of modules for ontologies that are candidates for deletion.
 
 
-**Documenting the ontology:**
+## Documenting the ontology
 
-MIRO paper: https://jbiomedsem.biomedcentral.com/articles/10.1186/s13326-017-0172-7 
+* MIRO paper: https://jbiomedsem.biomedcentral.com/articles/10.1186/s13326-017-0172-7 
 
-Christian and Anna are concerned that the MIRO recommendations are too extensive.  There are some good ideas in it, however.  Christian suggests we make a skeleton, forget the MUST and SHOULD categories.
+* Christian and Anna are concerned that the MIRO recommendations are too extensive.  There are some good ideas in it, however.  Christian suggests we make a skeleton, forget the MUST and SHOULD categories.
 
-Mike suggests we focus on Section A.
+* Mike suggests we focus on Section A.
 
-Christian notes we've already done some work that fits into Section C, and there are important and/or easy ideas in the other sections as well.  
+* Christian notes we've already done some work that fits into Section C, and there are important and/or easy ideas in the other sections as well.  
 
-The first task is to collect the information that would need to be added. We should document the potential changes in Confluence and perhaps also JIRA.
+* The first task is to collect the information that would need to be added. We should document the potential changes in Confluence and perhaps also JIRA.
 
-Javed is wondering about existing VIVO ontology documentation.
+* Javed is wondering about existing VIVO ontology documentation.
 
-We have a lot of links:
-http://guide.openrif.org/guide/home.html
-https://wiki.duraspace.org/display/VIVODOC19x/Ontology+Reference
-https://vivo-project.github.io/ontology-explorer
-http://www.essepuntato.it/lode/owlapi/http://vivoweb.org/ontology/core
+* We have a lot of links:
+    * http://guide.openrif.org/guide/home.html
+    * https://wiki.duraspace.org/display/VIVODOC19x/Ontology+Reference
+    * https://vivo-project.github.io/ontology-explorer
+    * http://www.essepuntato.it/lode/owlapi/http://vivoweb.org/ontology/core
 
-The ontology link from vivoweb.org goes to the OpenRIF community repository.
+* The ontology link from vivoweb.org goes to the OpenRIF community repository.
 
-The VIVO-ISF link on the front page of openrif.org is broken.
+* The VIVO-ISF link on the front page of openrif.org is broken.
 
-We need to tie these together a bit more.  Perhaps the ontology explorer needs to be linked from the ontology explorer.
+* We need to tie these together a bit more.  Perhaps the ontology explorer needs to be linked from the ontology explorer.
 
-MIRO investigation could be a potential Sprint 2 task.
+* MIRO investigation could be a potential Sprint 2 task.
 
 
-**Humanities Model:**
+## Humanities Model
 
 * Ralph is interested in this, has not done a local implementation, waiting to see where VIVO goes with it.
 
@@ -74,13 +74,13 @@ MIRO investigation could be a potential Sprint 2 task.
 * Christian thinks we may be able to use IMDB identifiers.
 
 Relevant links:
-https://www.loc.gov/marc/relators/relaterm.html
-https://www.loc.gov/bibframe/
-https://www.ld4l.org/
-https://www.ddialliance.org/
-http://lov.okfn.org/dataset/lov/ is a search engine for ontologies.
-http://musicontology.com/
-https://scholars.duke.edu/research shows what Duke has added to their system.
+* https://www.loc.gov/marc/relators/relaterm.html
+* https://www.loc.gov/bibframe/
+* https://www.ld4l.org/
+* https://www.ddialliance.org/
+* http://lov.okfn.org/dataset/lov/ is a search engine for ontologies.
+* http://musicontology.com/
+* https://scholars.duke.edu/research shows what Duke has added to their system.
 
 
 
