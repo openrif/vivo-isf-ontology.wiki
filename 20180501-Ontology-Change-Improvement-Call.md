@@ -4,7 +4,7 @@
 
 **Agenda**: https://wiki.duraspace.org/display/VIVO/2018-05-01+Ontology+Improvement+Call
 
-* Ralph wondered if Duraspace is going to pay for Slack now that we're nearing our 10,000 message free-slack limit. 
+Ralph wondered if Duraspace is going to pay for Slack now that we're nearing our 10,000 message free-slack limit. 
     * He suggested setting up spaces at UAB's Microsoft Teams.  
     * Marijane suggested Gitter, but Ralph raised concerns about new GDPR regulations and the fact that Gitter has not been recently updated.
 
@@ -20,7 +20,7 @@ Javed reports that we are almost done with what we've set out to do.
     * Mike notes that the "has phase" relationship seems wrong, because clinical trials themselves are phases, they don't have them.  We need to analyze what we can say now, what do we want to be able to say, and how do we want to be able to say it/what is the best way to say it?
     * The VIVO Scientific Research namespace is misnamed, it's all about Clinical Research
 
-Continuing discussion of modules:
+**Continuing discussion of modules:**
 * Mike notes that eagle-i goes into much more detail than VIVO needs.
 * Melissa would like to be able to attach specific concepts to publications, like organisms.
 * Being able to do this would require loading relevant ontologies, but many of them are very large, and it would be better if they were a service, like VIVO does with FACT.  So sometimes eagle-i is a module, sometimes it's a service.
@@ -34,7 +34,7 @@ Continuing discussion of modules:
 * Mike thinks we need to have a workshop, with everyone sharing the work they already have beforehand to set the stage for a conversation at the workshop.
 
 
-Conversation about cleaning and Unconference sessions at the conference:
+**Conversation about cleaning and Unconference sessions at the conference:**
 * Javed views this as being about removing obsolete concepts
 * Mike notes that the VCARD cleanup is very tactical and it would be good to expose people to those issues, it would be good to have a session about that.
 * If we also had scientific research and humanities sessions, we're covering all the bases
@@ -44,7 +44,7 @@ Conversation about cleaning and Unconference sessions at the conference:
 * Damaris says Duke refers to the Getty AAT a lot: http://www.getty.edu/vow/AATHierarchy?find=dance&logic=AND&note=&page=1&subjectid=300054137
 * Mike heard about a Humanities ontology at OR and will dig it up.  "Humanities" may not be the right terminology.
 
-Javed has some comments about inference:
+**Javed has some comments about inference:**
 * Not sure if any institution or the software is using the upper level ontology classes.  Which raises questions:
     * If no one is using them, why are they part of the ontology?
     * And why are we generating all the triples for them?
