@@ -19,7 +19,7 @@ https://jira.duraspace.org/browse/VIVO-1528
 * Javed points out that people think about domains and ranges as constraints, even though they are not, so lots of ontology developers leave them blank
 * Several people ask, doesn't that apply more to object properties than datatype properties?  Javed doesn't think so.
 * So people can put whatever they want in a datatype property.  Even a URL for a page number.
-* This is the problem that SHACL was designed to solve.  Ralph notes that the Product Evolution group isn't interested in SHACL; but Mike believes this is a premature ruling.  Nobody yet knows enough about SHACL to know whether VIVO can use it, and the Ontology TF has the best chance of understanding that.  Product Evolution is making some specious statements about RDF in VIVO, but we don't want to worry about that right now.
+* This is the problem that SHACL was designed to solve.  Ralph notes that the Product Evolution group may not be interested in SHACL; but Mike believes this is a premature ruling.  Nobody yet knows enough about SHACL to know whether VIVO can use it, and the Ontology TF has the best chance of understanding that.  Product Evolution is making some specious statements about RDF in VIVO, but we don't want to worry about that right now.
 * Back to the issue at hand, Brian agrees that this issue seems like an app config problem, but it does seem like it would be nice if the ontology had more detail to help the application do what it needs to do.
 * This would be particularly useful for the Overview properties.
 * Stefan's PR is a practical solution.
