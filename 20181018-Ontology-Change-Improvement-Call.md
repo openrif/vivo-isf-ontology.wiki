@@ -1,6 +1,6 @@
 2018.10.18
 
-**Attendees**: Brian Lowe, Ralph O'Flinn, Damaris Murry
+**Attendees**: Brian Lowe, Ralph O'Flinn, Damaris Murry, Marijane White
 
 We're reviewing the old Change Process proposal:
 https://docs.google.com/document/d/1FVxKmYHfDglgrBHseKcssBZ5NUXMgQ9lBJVWyNpgpdA/edit#
